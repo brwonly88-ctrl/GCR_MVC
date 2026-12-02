@@ -1,0 +1,46 @@
+
+body {
+    color:#5599EE;background-color:white;font-family:Arial;
+}
+
+label {
+    display: inline-block; width: 20%;
+}
+
+#haut {
+    margin: 2% 2% 2% 2% ;height:10%; background-color:#BBEEFF;
+}
+
+#bas {
+    margin : 2% 2% 2% 2%;clear:left;background-color:#99CCDD;color:white;height:88%;
+}
+
+#gauche {
+    float:left;width:18%; background-color:#BBEEFF; height:100%;
+}
+
+#droite {
+    float:left;width:80%; background-color:white; height:100%;
+}
+
+#formPraticien, #formMedicament{
+    padding-left: 20px;
+}
+
+#formMedicament{
+    padding-top: 10px;
+}
+
+#formPraticien label, #formMedicament label { 
+ display: inline-block; 
+ width: 20%; 
+} 
+
+#formPraticien input, #formMedicament input, #formMedicament textarea { 
+ margin-top: 10px; 
+}
+
+label, textarea{
+ display:inline-block; 
+ vertical-align:middle; 
+} 
