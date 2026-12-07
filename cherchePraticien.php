@@ -37,15 +37,15 @@
             echo '<br/>';
             echo formInputText('NOM :', 'PRA_NOM', $res['PRA_NOM'], 50, 50, 3, 'PRA_NOM', 1, 'true');
             echo '<br/>';
-            echo formInputText('PRENOM :', 'PRA_PRENOM', $res['PRA_PRENOM'], 50, 50, 4, 'PRA_PRENOM', 1,'true');
+            echo formInputText('PRENOM :', 'PRA_PRENOM', $res['PRA_PRENOM'], 50, 50, 5, 'PRA_PRENOM', 1,'true');
             echo '<br/>';
-            echo formInputText('CP :', 'PRA_CP', $res['PRA_CP'], 50, 50, 5, 'PRA_CP', 1, 'true');
+            echo formInputText('CP :', 'PRA_CP', $res['PRA_CP'], 50, 50, 6, 'PRA_CP', 1, 'true');
             echo '<br/>';
             echo formInputText('VILLE :', 'PRA_VILLE', $res['PRA_VILLE'], 50, 50, 5, 'PRA_VILLE', 1,'true');
             echo '<br/>';
-            echo formInputText('COEF. NOTORIETE :', 'PRA_COEF', $res['PRA_COEF'], 50, 50, 5, 'PRA_COEF', 1,'true');
+            echo formInputText('COEF. NOTORIETE :', 'PRA_COEF', $res['PRA_COEF'], 50, 50, 7, 'PRA_COEF', 1,'true');
             echo '<br/>';
-            echo formInputText('TYPE PRATICIEN :', 'TP_LIBELLE', $res['TP_LIBELLE'], 50, 50, 5, 'TP_LIBELLE', 1, 'true');
+            echo formInputText('TYPE PRATICIEN :', 'TP_LIBELLE', $res['TP_LIBELLE'], 50, 50, 8, 'TP_LIBELLE', 1, 'true');
             echo '<br/>';
     }
 ?>
