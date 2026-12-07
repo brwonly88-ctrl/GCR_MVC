@@ -5,6 +5,13 @@
         <group>
             <file>file:/C:/wamp64/www/GCR_MVC/Modele/SourceDonnees.inc.php</file>
             <file>file:/C:/wamp64/www/GCR_MVC/Vue/formPRATICIEN.php</file>
+            <file>file:/C:/wamp64/www/GCR_MVC/Contrôleur/index.php</file>
+            <file>file:/C:/wamp64/www/GCR_MVC/Vue/Identif.php</file>
+            <file>file:/C:/wamp64/www/GCR_MVC/Include/Bibliotheque01.inc.php</file>
+            <file>file:/C:/wamp64/www/GCR_MVC/Include/entete.inc.php</file>
+            <file>file:/C:/wamp64/www/GCR_MVC/Styles/gcr.css</file>
+            <file>file:/C:/wamp64/www/GCR_MVC/Styles/gcr2.css</file>
+            <file>file:/C:/wamp64/www/GCR_MVC/Include/entete2.inc.php</file>
         </group>
     </open-files>
 </project-private>

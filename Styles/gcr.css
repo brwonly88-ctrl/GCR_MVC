@@ -8,11 +8,11 @@ label {
 }
 
 #haut {
-    margin: 2% 2% 2% 2% ;height:10%; background-color:#BBEEFF;
+    margin: 2%  ;height:10%; background-color:#BBEEFF;
 }
 
 #bas {
-    margin : 2% 2% 2% 2%;clear:left;background-color:#99CCDD;color:white;height:88%;
+    margin : 2% ;clear:left;background-color:#99CCDD;color:white;height:88%;padding-left:20px;padding-bottom:20px;
 }
 
 #gauche {
@@ -23,24 +23,16 @@ label {
     float:left;width:80%; background-color:white; height:100%;
 }
 
-#formPraticien, #formMedicament{
-    padding-left: 20px;
+#formPraticien {
+    padding-left: 20px;padding-top:20px;
 }
 
-#formMedicament{
-    padding-top: 10px;
-}
-
-#formPraticien label, #formMedicament label { 
+#formPraticien label{ 
  display: inline-block; 
  width: 20%; 
+ vertical-align: middle;
 } 
 
-#formPraticien input, #formMedicament input, #formMedicament textarea { 
+#formPraticien input { 
  margin-top: 10px; 
 }
-
-label, textarea{
- display:inline-block; 
- vertical-align:middle; 
-} 

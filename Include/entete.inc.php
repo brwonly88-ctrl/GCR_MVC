@@ -6,7 +6,7 @@
         <!-- Encodage des caractères (accents, etc.) -->
         <meta charset= "UTF-8"/>
         <!-- Lien vers la feuille de style CSS -->
-        <link rel="stylesheet" href="Styles/gcr.css?version = 2"/>
+        <link rel="stylesheet" href="../Styles/gcr.css?version = 2"/>
                 <!-- Titre affiché dans l'onglet du navigateur -->
         <title>GSB : Suivi de la Visite médicale </title>
     </head>

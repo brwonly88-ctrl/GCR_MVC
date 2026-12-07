@@ -7,7 +7,7 @@
         
 <?php
 
-$choixPraticien = isset($choixPraticien) ? $choixPraticien : '';
+$choixPraticien = isset($POST_['praticien']) ? $_POST['praticien'] : null;
 
 echo formSelectDepuisRecordset('praticien', 'praticien', 'Sélection du Praticien', $stmtPraticiens, 1, $choixPraticien);
     ?>

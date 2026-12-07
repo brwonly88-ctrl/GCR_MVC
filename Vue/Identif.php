@@ -1,7 +1,7 @@
 <?php
 
-require_once './Include/Bibliotheque01.inc.php';
-require_once './Include/Securite.inc.php';
+require_once('../Include/Bibliotheque01.inc.php');
+require_once('../Include/Securite.inc.php');
 
 $erreur = null;
 
